@@ -1,5 +1,5 @@
 <template>
-  <div class="card mb-3">
+  <div class="card mb-3" data-extract-markup>
     <div class="card-body">
       <h1 class="text-success">{{ msg }}</h1>
       <h3>
