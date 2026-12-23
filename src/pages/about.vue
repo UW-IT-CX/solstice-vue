@@ -11,18 +11,18 @@
 </template>
 
 <script>
-import DefaultLayout from '@/layouts/default.vue'
+  import DefaultLayout from '@/layouts/default.vue'
 
-export default {
-  name: 'PagesAbout',
-  components: {
-    DefaultLayout,
-  },
-  data() {
-    return {
-      pageTitle: 'About',
-    }
-  },
-  methods: {},
-}
+  export default {
+    name: 'PagesAbout',
+    components: {
+      DefaultLayout,
+    },
+    data() {
+      return {
+        pageTitle: 'About',
+      }
+    },
+    methods: {},
+  }
 </script>

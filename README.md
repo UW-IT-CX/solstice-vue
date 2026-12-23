@@ -56,7 +56,7 @@ No manual route registration is needed. A page can use the default layout like t
 </template>
 
 <script setup>
-import DefaultLayout from '@/layouts/default.vue'
+  import DefaultLayout from '@/layouts/default.vue'
 </script>
 ```
 
@@ -89,17 +89,17 @@ The `@` alias points to `src/`.
 
 ## Available scripts
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the Vite development server with hot reload. |
-| `npm run build` | Build the production site into `dist/`. |
-| `npm run preview` | Preview the production build locally. Run `npm run build` first. |
-| `npm test` | Run unit tests with Vitest. |
-| `npm run coverage` | Run Vitest once with coverage reporting. |
-| `npm run oxlint` | Lint the project with Oxlint. |
-| `npm run oxlint:fix` | Lint and apply available fixes. |
-| `npm run oxfmt` | Format files in `src/` with Oxfmt. |
-| `npm run oxfmt:check` | Check formatting without changing files. |
+| Command               | Description                                                      |
+| --------------------- | ---------------------------------------------------------------- |
+| `npm run dev`         | Start the Vite development server with hot reload.               |
+| `npm run build`       | Build the production site into `dist/`.                          |
+| `npm run preview`     | Preview the production build locally. Run `npm run build` first. |
+| `npm test`            | Run unit tests with Vitest.                                      |
+| `npm run coverage`    | Run Vitest once with coverage reporting.                         |
+| `npm run oxlint`      | Lint the project with Oxlint.                                    |
+| `npm run oxlint:fix`  | Lint and apply available fixes.                                  |
+| `npm run oxfmt`       | Format files in `src/` with Oxfmt.                               |
+| `npm run oxfmt:check` | Check formatting without changing files.                         |
 
 ## Deployment notes
 

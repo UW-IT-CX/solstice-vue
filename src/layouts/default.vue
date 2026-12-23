@@ -19,31 +19,31 @@
         <div class="col">Copyright &copy; {{ currentYear }} University of Washington</div>
       </div>
     </div>
-    </footer>
+  </footer>
 </template>
 
 <script>
-export default {
-  name: 'DefaultLayout',
-  components: {},
-  props: {
-    pageTitle: {
-      type: String,
-      required: true,
+  export default {
+    name: 'DefaultLayout',
+    components: {},
+    props: {
+      pageTitle: {
+        type: String,
+        required: true,
+      },
     },
-  },
-  data() {
-    return {
-      // minimum application setup overrides
-      appName: 'App Name',
-      // automatically set year
-      currentYear: new Date().getFullYear(),
-    }
-  },
-  created: function () {
-    // constructs page title in the following format "Page Title - AppName"
-    // document.title = this.pageTitle + " - " + this.appName;
-    document.title = `${this.pageTitle} - ${this.appName}`
-  },
-}
+    data() {
+      return {
+        // minimum application setup overrides
+        appName: 'App Name',
+        // automatically set year
+        currentYear: new Date().getFullYear(),
+      }
+    },
+    created: function () {
+      // constructs page title in the following format "Page Title - AppName"
+      // document.title = this.pageTitle + " - " + this.appName;
+      document.title = `${this.pageTitle} - ${this.appName}`
+    },
+  }
 </script>
