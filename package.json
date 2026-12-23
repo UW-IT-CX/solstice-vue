@@ -1,5 +1,5 @@
 {
-  "name": "itweb-vue",
+  "name": "solstice-vue",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -12,7 +12,7 @@
     "oxlint": "oxlint",
     "oxlint:fix": "oxlint --fix",
     "oxfmt": "oxfmt src/",
-    "oxfmt:check": "oxfmt --check src/",
+    "oxfmt:check": "oxfmt --check"
   },
   "dependencies": {
     "@popperjs/core": "^2.11.8",
