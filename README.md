@@ -43,8 +43,14 @@ npm run build
 npm run test:unit
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+### Lint with [oxlint](https://oxc.rs/docs/guide/usage/linter.html)
 
 ```sh
-npm run lint
+npm run oxlint
+```
+
+### Format with [oxfmt](https://oxc.rs/docs/guide/usage/formatter.html)
+
+```sh
+npm run oxfmt
 ```
