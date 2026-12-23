@@ -1,6 +1,9 @@
 {
-  // ignore eslint and biome
-  "language_servers": ["!eslint", "!biome", "oxlint", "oxfmt"],
+  // Keep other language servers (including Vue) enabled; prefer Oxc over ESLint and Biome.
+  "language_servers": ["!eslint", "!biome", "oxlint", "oxfmt", "..."],
+
+  // Match the VS Code workspace settings: lint on type, but don't format on save.
+  "format_on_save": "off",
   "lsp": {
     "oxlint": {
       "initialization_options": {
@@ -13,42 +16,35 @@
           "unusedDisableDirectives": "deny"
         }
       }
-    },
-    "oxfmt": {
-      "initialization_options": {
-        "settings": {
-          "configPath": null
-          //"run": "onSave",
-        }
-      }
     }
   },
-  // ... other settings
+
   "languages": {
     "CSS": {
-      "formatter": { "language_server": { "name": "oxfmt" } },
-      "format_on_save": "off"
+      "formatter": { "language_server": { "name": "oxfmt" } }
     },
     "SCSS": {
-      "formatter": { "language_server": { "name": "oxfmt" } },
-      "format_on_save": "off"
+      "formatter": { "language_server": { "name": "oxfmt" } }
+    },
+    "HTML": {
+      "formatter": { "language_server": { "name": "oxfmt" } }
     },
     "JSON": {
-      "formatter": { "language_server": { "name": "oxfmt" } },
-      "format_on_save": "off"
+      "formatter": { "language_server": { "name": "oxfmt" } }
     },
     "JSONC": {
-      "formatter": { "language_server": { "name": "oxfmt" } },
-      "format_on_save": "off"
+      "formatter": { "language_server": { "name": "oxfmt" } }
     },
     "Vue.js": {
-      "formatter": { "language_server": { "name": "oxfmt" } },
-      "format_on_save": "off"
+      "formatter": { "language_server": { "name": "oxfmt" } }
     },
     "JavaScript": {
       "formatter": { "language_server": { "name": "oxfmt" } }
     },
     "TypeScript": {
+      "formatter": { "language_server": { "name": "oxfmt" } }
+    },
+    "TSX": {
       "formatter": { "language_server": { "name": "oxfmt" } }
     }
   }
