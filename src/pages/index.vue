@@ -6,8 +6,7 @@
         pariatur ab, tempore illo est, ea ipsum saepe quam dignissimos fugit! Iusto omnis excepturi
         facilis deleniti? Officiis, ad illum.
       </p>
-      <TheWelcome></TheWelcome>
-      <HelloWorld></HelloWorld>
+      <HelloWorld :msg="'Hello there!'" />
     </template>
   </DefaultLayout>
 </template>
